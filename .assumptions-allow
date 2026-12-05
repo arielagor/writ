@@ -1,0 +1,3 @@
+# Assumptions registry carve-outs (~/.claude/registry; plan 2026-12-04, Wave 4).
+# Format: glob | reason | until YYYY-MM-DD  or  glob | reason | frozen
+eval/config.yaml | pre-registered evaluation (PREREG); the pinned model ids are part of the protocol | frozen
